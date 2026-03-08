@@ -1,7 +1,11 @@
 {
   "compilerOptions": {
     "target": "ES2017",
-    "lib": ["dom", "dom.iterable", "esnext"],
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
     "allowJs": true,
     "skipLibCheck": true,
     "strict": true,
@@ -11,7 +15,7 @@
     "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "isolatedModules": true,
-    "jsx": "preserve",
+    "jsx": "react-jsx",
     "incremental": true,
     "plugins": [
       {
@@ -19,9 +23,27 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": [
+        "./*"
+      ]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "app/manga/[mangaId]/chapters/page.jsx", "app/manga-list/page.jsx", "app/Core/Home.jsx", "app/(home)/layout.jsx", "app/(home)/manga/layout.jsx", "app/(home)/page.tsx", "app/page.jsx", "app/(core)/manga/[mangaId]/chapter/[chapterId]/read/page.jsx"],
-  "exclude": ["node_modules"]
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    "app/manga/[mangaId]/chapters/page.jsx",
+    "app/manga-list/page.jsx",
+    "app/Core/Home.jsx",
+    "app/(home)/layout.jsx",
+    "app/(home)/manga/layout.jsx",
+    "app/(home)/page.tsx",
+    "app/page.jsx",
+    "app/(core)/manga/[mangaId]/chapter/[chapterId]/read/page.jsx",
+    ".next/dev/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
 }

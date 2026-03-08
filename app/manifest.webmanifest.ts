@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
+  // Use explicit extension route by renaming the file to manifest.webmanifest.ts
   return {
     "scope": "/", // Added: Defines the navigation scope. Prevents navigation outside the app's domain, enhancing PWA security and user experience.
     "name": "AI Manga Reader",
